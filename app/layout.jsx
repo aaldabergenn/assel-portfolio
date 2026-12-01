@@ -5,7 +5,7 @@ import "@fontsource/figtree/latin-600.css";
 import "./globals.css";
 
 export const metadata = {
-  title: "Assel Aldabergen: ML, UX and web",
+  title: "Assel Aldabergen | AI Developer & Computer Science Student",
 };
 
 export const viewport = {

@@ -1,7 +1,7 @@
 export default function Contacts() {
   return (
     <footer>
-      <h2>Contact</h2>
+      <h2 id="contact">Contact</h2>
       <p className="plain">
         <a href="https://github.com/aaldabergenn">github.com/aaldabergenn</a>
         <br />

@@ -1,6 +1,16 @@
 export default function Skills() {
   return (
     <section>
+      <h2>Technologies I’ve worked with</h2>
+      <ul className="chips">
+        <li>Next.js</li>
+        <li>Vercel</li>
+        <li>Node.js</li>
+        <li>Express</li>
+        <li>MongoDB</li>
+        <li>Python</li>
+      </ul>
+
       <h2>What I want to learn</h2>
       <p className="plain">
         I have built a full-stack app on Node.js. Next, I want to see how a
@@ -9,8 +19,6 @@ export default function Skills() {
         part of the daily workflow.
       </p>
       <ul className="chips">
-        <li>Next.js</li>
-        <li>Vercel</li>
         <li>Firebase</li>
         <li>Stripe</li>
         <li>Trigger.dev</li>
