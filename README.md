@@ -1,4 +1,4 @@
-# Assel Aldabergen — Portfolio
+# Assel Aldabergen - Portfolio
 
 An English-language portfolio built with Next.js App Router. The home page is statically rendered and follows the browser's light or dark color preference.
 
