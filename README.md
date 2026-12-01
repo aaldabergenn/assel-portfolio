@@ -1,5 +1,7 @@
 # Assel Aldabergen - Portfolio
 
+[View live portfolio](https://assel-portfolio.vercel.app/)
+
 An English-language portfolio built with Next.js App Router. The home page is statically rendered and follows the browser's light or dark color preference.
 
 ## Run locally
@@ -23,3 +25,4 @@ Open http://localhost:3000. To verify a production build, run `npm run build` fo
 ## Deploy to Vercel
 
 Push the `main` branch to GitHub and import the repository in Vercel. Use the Next.js framework preset and the repository root as the root directory. The site requires no application environment variables.
+
