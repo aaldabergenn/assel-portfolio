@@ -6,44 +6,6 @@ export default function Projects() {
     <section aria-labelledby="projects">
       <h2 id="projects">Selected work</h2>
 
-      <section className="panel warfarin">
-        <div className="txt">
-          <h3>Warfarin dosing with machine learning</h3>
-          <div className="tag">
-            Research manuscript with Bakhtiyar Abussagitov, in revision for a
-            journal
-          </div>
-          <p>
-            Does machine learning predict the stable warfarin dose better than
-            linear regression? We compared 8 models and 4 ways of handling
-            missing data on 6037 patients from 22 clinics. The best ensemble
-            gained only 0.22 mg/week, and the gain vanished on clinics the model
-            had never seen. The takeaway: check a model at the hospital where it
-            will be used.
-          </p>
-          <p className="note">The paper and code are not public yet.</p>
-        </div>
-        <div
-          className="mock"
-          role="img"
-          aria-label="Mean absolute error: linear regression 8.61, best ensemble 8.39 mg per week, bars start at zero"
-        >
-          <div className="bar">
-            <b>Linear model</b>
-            <i></i>8.61
-          </div>
-          <div className="bar w">
-            <b>Best ensemble</b>
-            <i></i>8.39
-          </div>
-          <div className="note">
-            Mean absolute error in mg/week. Bars start at zero, so you can see
-            how small the gap is.
-          </div>
-          <ScatterPlot compact />
-        </div>
-      </section>
-
       <section className="panel r coffee-studio">
         <div className="txt">
           <h3>Coffee Studio</h3>
@@ -89,6 +51,72 @@ export default function Projects() {
             />
           </div>
         </div>
+      </section>
+
+      <section className="panel warfarin">
+        <div className="txt">
+          <h3>Warfarin dosing with machine learning</h3>
+          <div className="tag">
+            Research manuscript with Bakhtiyar Abussagitov, in revision for a
+            journal
+          </div>
+          <p>
+            Does machine learning predict the stable warfarin dose better than
+            linear regression? We compared 8 models and 4 ways of handling
+            missing data on 6037 patients from 22 clinics. The best ensemble
+            gained only 0.22 mg/week, and the gain vanished on clinics the model
+            had never seen. The takeaway: check a model at the hospital where it
+            will be used.
+          </p>
+          <p className="note">The paper and code are not public yet.</p>
+        </div>
+        <div
+          className="mock"
+          role="img"
+          aria-label="Mean absolute error: linear regression 8.61, best ensemble 8.39 mg per week, bars start at zero"
+        >
+          <div className="bar">
+            <b>Linear model</b>
+            <i></i>8.61
+          </div>
+          <div className="bar w">
+            <b>Best ensemble</b>
+            <i></i>8.39
+          </div>
+          <div className="note">
+            Mean absolute error in mg/week. Bars start at zero, so you can see
+            how small the gap is.
+          </div>
+          <ScatterPlot compact />
+        </div>
+      </section>
+
+      <section className="panel pong-project">
+        <div className="txt">
+          <h3>Teaching AI to play Pong</h3>
+          <div className="tag">
+            Python, PyTorch, Gymnasium; course project with Bakhtiyar
+            Abussagitov
+          </div>
+          <p>
+            A custom Pong environment where we trained two reinforcement
+            learning agents, Double DQN and PPO, and compared them in training
+            and in recorded games.
+          </p>
+          <p>
+            <a href="https://github.com/aaldabergenn/pong-rl-dqn-vs-ppo">
+              See the code
+            </a>
+          </p>
+        </div>
+        <Image
+          className="shot gif"
+          src="/images/pong-gameplay.gif"
+          alt="Recorded Pong gameplay: Double DQN versus PPO"
+          width={320}
+          height={240}
+          unoptimized
+        />
       </section>
 
       <section className="panel offbeat">
@@ -151,34 +179,6 @@ export default function Projects() {
             unoptimized
           />
         </div>
-      </section>
-
-      <section className="panel pong-project">
-        <div className="txt">
-          <h3>Teaching AI to play Pong</h3>
-          <div className="tag">
-            Python, PyTorch, Gymnasium; course project with Bakhtiyar
-            Abussagitov
-          </div>
-          <p>
-            A custom Pong environment where we trained two reinforcement
-            learning agents, Double DQN and PPO, and compared them in training
-            and in recorded games.
-          </p>
-          <p>
-            <a href="https://github.com/aaldabergenn/pong-rl-dqn-vs-ppo">
-              See the code
-            </a>
-          </p>
-        </div>
-        <Image
-          className="shot gif"
-          src="/images/pong-gameplay.gif"
-          alt="Recorded Pong gameplay: Double DQN versus PPO"
-          width={320}
-          height={240}
-          unoptimized
-        />
       </section>
 
       <p className="plain">
